@@ -1,0 +1,20 @@
+.DS_Store
+
+# IDE / local machine files
+.idea/
+*.iml
+local.properties
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+.env
+
+# Android / Gradle
+.gradle/
+build/
+*/build/
+
+# Logs and generated output
+*.log
